@@ -1,0 +1,12 @@
+NewtonX — Senior DevOps Engineer (Step 3)
+Hands-on Terraform exercise repository
+
+Candidate: Daniel Kim
+Date: December 2026
+
+This file confirms the repository is ready for the live interview.
+Terraform and other code will be added during the screen-share session.
+
+Git checks performed:
+- init, commit, push, and pull verified from this machine
+- Public repository URL: (see README.md after push)
