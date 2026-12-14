@@ -9,4 +9,4 @@ Terraform and other code will be added during the screen-share session.
 
 Git checks performed:
 - init, commit, push, and pull verified from this machine
-- Public repository URL: https://github.com/jamilhussainsoftbuilds/newtonx-terraform-interview
+- Public repository URL: https://github.com/danielpro-dev/newtonx-terraform-interview

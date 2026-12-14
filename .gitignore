@@ -13,3 +13,7 @@ override.tf.json
 .DS_Store
 .idea/
 .vscode/
+
+# secrets
+token.txt
+.env
