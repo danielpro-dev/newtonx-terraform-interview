@@ -2,8 +2,8 @@
 
 Live Terraform exercise repo. Code will be added during the interview call.
 
-**Candidate:** Jamil Hussain  
-**Repo:** _(update with public URL after `gh repo create`)_
+**Candidate:** Daniel Kim  
+**Repo:** https://github.com/jamilhussainsoftbuilds/newtonx-terraform-interview
 
 ## Local setup verified
 
